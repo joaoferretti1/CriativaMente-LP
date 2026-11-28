@@ -1,0 +1,15 @@
+export default function Card({ icon, title, description }) {
+    return (
+        <div className="card">
+            <span>
+                <img src={icon} alt={title} width={64} height={64} />
+            </span>
+
+            <div>
+                <h3>{title}</h3>
+                <p>{description}</p>
+                <hr />
+            </div>
+        </div>
+    );
+}

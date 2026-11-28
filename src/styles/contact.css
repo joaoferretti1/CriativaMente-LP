@@ -1,0 +1,56 @@
+#contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-block: 4rem;
+}
+
+#contact header {
+  display: grid;
+  gap: 1.5rem;
+  text-align: center;
+  max-width: 33rem;
+}   
+
+#contact p {
+    color: var(--second-text-color);
+}   
+
+input {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #E6E6E6;
+    border-radius: 0.75rem;
+    outline: none;
+}
+
+textarea {  
+    width: 100%;
+    height: 88px;
+    padding: 1rem;
+    border: 1px solid #E6E6E6;
+    border-radius: 0.75rem;
+    outline: none;
+    resize: none;
+}
+
+#contact .contact-button {
+    display: flex;
+    justify-content: center;
+}
+
+#contact .contact-button button {
+    width: 170px;
+    height: 52px;
+}
+
+@media (width > 1280px) {
+    #contact {
+        padding-block: 7.5rem;
+    }
+
+    #contact header > span > h2 {
+        font-size: var(--fs-sm);
+        color: var(--primary-color);
+    }
+}   
